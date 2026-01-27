@@ -6,4 +6,4 @@ This article makes a compelling case that AI is augmenting software engineers ra
 
 
 ## Proof Reading
-Article checked for typos
+Article checked for typos from Tianze
